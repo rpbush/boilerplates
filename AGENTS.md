@@ -15,6 +15,12 @@ A Python CLI for managing infrastructure boilerplates, template libraries, templ
 - Before GitHub-facing work such as issues, branches, PRs, merges, tags, or releases, read this file and the relevant docs listed below.
 - For release-related work, always read `RELEASE.md` first.
 
+## Fork
+
+- This repository (`rpbush/boilerplates`) is a fork of upstream `ChristianLempa/boilerplates` and tracks its default branch. All history so far is upstream's.
+- Do not restructure, rename, or reformat upstream files. Keep local changes minimal and isolated so syncing with upstream stays conflict-free.
+- Contributions meant for the project go upstream as PRs. Issues, releases, tags, and version bumps described in `CONTRIBUTING.md` and `RELEASE.md` belong to upstream; do not create them from this fork.
+
 ## Repository map
 
 - Source: `cli/` - main CLI application and core runtime code.
